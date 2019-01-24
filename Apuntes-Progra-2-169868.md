@@ -15,6 +15,7 @@ UML Unified Model lenguaje/ayuda a tener la abtraccion del problema
 Modelar
 SRS/ Software Requirements Specification
 elicitacion, tener los requerimientos verbal y personalmente/capturar informacion
+EPM- usiness Process Management (BPM) is a discipline involving any combination of modeling, automation, execution, control
 
 hadoop-es un sistema de código abierto que se utiliza para almacenar, procesar y analizar grandes volúmenes de datos
 
