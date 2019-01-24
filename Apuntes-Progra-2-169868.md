@@ -42,3 +42,10 @@ https://www.scopus.com/inward/record.uri?eid=2-s2.0-77956355630&partnerID=40&md5
 Explicit use-case representation in object-oriented programming languages
 https://www.scopus.com/inward/record.uri?eid=2-s2.0-81455141906&doi=10.1145%2f2047849.2047856&partnerID=40&md5=adbe2e11edb188fd0b1afb9621f1c11e
 
+
+/////////////////////////////////////////////////////////////
+HTML forma
+CSS Formato
+JavaScript Comportamiento
+
+Buscar metodología en los index 
