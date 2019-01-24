@@ -48,4 +48,6 @@ HTML forma
 CSS Formato
 JavaScript Comportamiento
 
+HomeWork
 Buscar metodología en los index y hacer otra page en la wiki, como fueron extraidos los datos
+Hacer lo de indeed
