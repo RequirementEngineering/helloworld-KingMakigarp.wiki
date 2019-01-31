@@ -68,9 +68,4 @@ https://www.scopus.com/inward/record.uri?eid=2-s2.0-81455141906&doi=10.1145%2f20
 *JavaScript Comportamiento
 ///////////////////////////////////////////////////////////
 
->DevOps ---> “DevOps es un acrónimo inglés de development (desarrollo) y operations (operaciones), que se refiere a una metodología de desarrollo de software que se centra en la comunicación, colaboración e integración entre desarrolladores de software y los profesionales de sistemas en las tecnologías de la información (IT)”. 
-
-    *DevOps es una metodología para creación de software.
-    *DevOps se basa en la integración entre desarrolladores software y administradores de sistemas.
-    *DevOps permite fabricar software más rápidamente, con mayor calidad, menor coste y una altísima frecuencia de releases.
 
