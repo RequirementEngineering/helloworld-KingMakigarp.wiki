@@ -1,5 +1,7 @@
 
 >DevOps ---> “DevOps es un acrónimo inglés de development (desarrollo) y operations (operaciones), que se refiere a una metodología de desarrollo de software que se centra en la comunicación, colaboración e integración entre desarrolladores de software y los profesionales de sistemas en las tecnologías de la información (IT)”.
+
+
 ![DevOps Been]https://upload.wikimedia.org/wikipedia/commons/b/b5/Devops.svg
   
 > 
