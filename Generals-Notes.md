@@ -1,6 +1,6 @@
 # Verification and validation
 
-Verificatoin------> Am I building the product right?
+Verification------> Am I building the product right?
 Validation-----> Am I building the right product?------>Software testin is primarily a validation activity
 
 # CHAOS Report
