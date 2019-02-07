@@ -8,3 +8,7 @@ Validation--meet the requirements right---> Am I building the right product?----
 
 ![](https://i.ibb.co/3CsFbbT/Captura.png)
 [Link de la referencia](https://it-cisq.org/wp-content/uploads/2018/10/The-Cost-of-Poor-Quality-Software-in-the-US-2018-Report.pdf)
+
+# Quality and Ethics
+
+Deviations of requirements
